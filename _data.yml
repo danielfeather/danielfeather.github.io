@@ -1,0 +1,16 @@
+lang: en
+
+home:
+  welcome: Hello, I am a Software Engineer I promise
+
+menu_links: []
+extra_head: []
+
+# Metas plugin https://lume.land/plugins/metas/#description
+metas:
+  site: Daniel Feather
+  description: General description of the blog
+  title: "=title"
+  image: "=image"
+  twitter: "@username"
+  lang: en
